@@ -41,6 +41,12 @@ static const keypatch harpoonwlpatch[] = {
     { 238+20, "back", LED_MOUSE + 1, KEY_NONE },
 };
 
+// Same two zones as the Harpoon WL, but the order is swapped: zone 0 is the logo, zone 1 the DPI LED
+static const keypatch harpoonv2wlpatch[] = {
+    { 237+20, "back", LED_MOUSE,     KEY_NONE },
+    { 238+20, "dpi",  LED_MOUSE + 1, KEY_NONE },
+};
+
 static const keypatch katarproxtpatch[] = {
     { 237+20, "dpi",  LED_MOUSE,     KEY_NONE },
 };
@@ -143,6 +149,7 @@ static const keypatches mappatches[] = {
     ADD_PATCH(V_CORSAIR, P_M95,          m95patch),
     ADD_PATCH(V_CORSAIR, P_IRONCLAW_W_U, icwpatch),
     ADD_PATCH(V_CORSAIR, P_HARPOON_WL_U, harpoonwlpatch),
+    ADD_PATCH(V_CORSAIR, P_HARPOON_V2_WL, harpoonv2wlpatch),
     ADD_PATCH(V_CORSAIR, P_KATAR_PRO_XT, katarproxtpatch),
     ADD_PATCH(V_CORSAIR, P_KATAR_PRO,    katarproxtpatch),
     ADD_PATCH(V_CORSAIR, P_K95_LEGACY,   k95legacypatch),
